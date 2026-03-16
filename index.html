@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的第一个网页</title>
+    <style>
+        /* 这里是CSS样式 */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f0f0f0;
+            text-align: center;
+            padding-top: 50px;
+        }
+        h1 {
+            color: #333;
+        }
+        button {
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>欢迎来到我的数字小屋</h1>
+    <p>这是我用HTML写的第一行文字。</p>
+    <button id="myButton">点我有惊喜</button>
+
+    <script>
+        // 这里是JavaScript
+        document.getElementById('myButton').addEventListener('click', function() {
+            alert('🎉 恭喜你，触发了第一个交互！');
+        });
+    </script>
+</body>
+</html>
